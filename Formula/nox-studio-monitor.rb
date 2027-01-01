@@ -1,0 +1,34 @@
+class NoxStudioMonitor < Formula
+  desc "Watches and tests MIDI, audio and USB in a home studio"
+  homepage "https://github.com/nox-modus/nox-studio-monitore"
+  url "https://github.com/nox-modus/nox-studio-monitore.git",
+      tag:      "v0.1.0",
+      revision: "376fe5580d70b6cb5a9e285b14c9886dc41454ee"
+  license "MIT"
+
+  depends_on :macos
+
+  def install
+    system "./build.sh"
+    prefix.install "NOX-STUDIO-Monitor.app"
+    app = opt_prefix/"NOX-STUDIO-Monitor.app"
+    # Without options: open the app. With options, such as --selftest: run it in the terminal.
+    (bin/"nox-studio-monitor").write <<~SH
+      #!/bin/sh
+      [ $# -eq 0 ] && exec open "#{app}"
+      exec "#{app}/Contents/MacOS/NOX-STUDIO-Monitor" "$@"
+    SH
+  end
+
+  def caveats
+    <<~EOS
+      Start the app with:
+        nox-studio-monitor
+      It keeps watching from the menu bar, under "Studio".
+    EOS
+  end
+
+  test do
+    assert_match version.to_s, shell_output("#{bin}/nox-studio-monitor --version")
+  end
+end
