@@ -2,7 +2,7 @@
 
 | Formula | What it is |
 |---|---|
-| `nox-studio-monitor` | [NOX-STUDIO-Monitor](https://github.com/nox-modus/nox-studio-monitore): watches and tests MIDI, audio and USB in a home studio |
+| `nox-studio-monitor` | [NOX-STUDIO-Monitor](https://github.com/nox-modus/nox-studio-monitor): watches and tests MIDI, audio and USB in a home studio |
 
 ```bash
 brew install nox-modus/tap/nox-studio-monitor

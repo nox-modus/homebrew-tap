@@ -1,7 +1,7 @@
 class NoxStudioMonitor < Formula
   desc "Watches and tests MIDI, audio and USB in a home studio"
-  homepage "https://github.com/nox-modus/nox-studio-monitore"
-  url "https://github.com/nox-modus/nox-studio-monitore.git",
+  homepage "https://github.com/nox-modus/nox-studio-monitor"
+  url "https://github.com/nox-modus/nox-studio-monitor.git",
       tag:      "v0.3.0",
       revision: "669977c008afc301c6cbdecd5e950c1b14f493b7"
   license "MIT"
