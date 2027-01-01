@@ -2,8 +2,8 @@ class NoxStudioMonitor < Formula
   desc "Watches and tests MIDI, audio and USB in a home studio"
   homepage "https://github.com/nox-modus/nox-studio-monitore"
   url "https://github.com/nox-modus/nox-studio-monitore.git",
-      tag:      "v0.1.0",
-      revision: "376fe5580d70b6cb5a9e285b14c9886dc41454ee"
+      tag:      "v0.2.0",
+      revision: "e2dbc2c17035ed0683e8dd7a6383ba082f90b766"
   license "MIT"
 
   depends_on :macos
@@ -22,9 +22,12 @@ class NoxStudioMonitor < Formula
 
   def caveats
     <<~EOS
-      Start the app with:
+      Start the app once with:
         nox-studio-monitor
-      It keeps watching from the menu bar, under "Studio".
+      From then on you find it in Spotlight, Raycast and ~/Applications.
+
+      Before you uninstall it, remove that starter with:
+        nox-studio-monitor --remove-from-applications
     EOS
   end
 
