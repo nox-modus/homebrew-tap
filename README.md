@@ -7,3 +7,7 @@
 ```bash
 brew install nox-modus/tap/nox-studio-monitor
 ```
+
+## More from NOX-MODUS
+
+Music and other instruments: [nox-modus.functarial.workers.dev](https://nox-modus.functarial.workers.dev/)
